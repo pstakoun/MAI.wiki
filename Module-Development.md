@@ -4,7 +4,7 @@ Modules for MAI take the form of java .class files that are inserted alongside M
 ## Creating a Module
 Development of MAI modules is a relatively simple process. You will find all the methods needed in your module, and the variables at your disposal, in the Module interface (Module.java). To use this interface, your module must implement it.
 
-# Basic module template:
+### Basic module template:
 ```Java
 package me.pstakoun.mai;
 
